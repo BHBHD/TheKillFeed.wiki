@@ -39,4 +39,5 @@
     * Set Zones such as Trade Zones or Safe Zones, anywhere on the Map.
     * Bot will warn Team Leaders and /or Zone Owners When Survivors come within the Zones.
 * Pull up Survivor stats using `!stats [ign]`
+* Ability to change prefix 
 * And a lot more..
