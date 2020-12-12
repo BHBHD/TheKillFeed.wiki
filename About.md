@@ -22,17 +22,18 @@
     * (Best) Kill Streak, (Best) Death Streak
     * Today Kills, Today Deaths, Monthly Kills
     * Special Ones:
-        * Spawn Kills, Combat Logs
-        * Rage Quits, Distance Traveled
+        * Spawn Kills, Combat Logs.
+        * Rage Quits, Distance Traveled.
         * And Much More..
 * Server Managements:
-    * Server Stats
-    * Server Player Count
-    * Server's CPU/GPU Usage
+    * Server Stats.
+    * Server Restart.
+    * Server Player Count.
+    * Server's CPU/GPU Usage.
     * And More.
 * Player Management:
     * Ban & Unban directly from from discord.
-    * Whitelisting
+    * Whitelisting.
     * Player's Stats Reset.
 * Zones Detection:
     * Set Zones such as Trade Zones or Safe Zones, anywhere on the Map.
